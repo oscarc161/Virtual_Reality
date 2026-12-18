@@ -22,4 +22,10 @@ class Sun{
       this.dy = 0;
     }
   }
+
+  collect(){
+    if(this.collected){
+      this.y -= 10;
+    }
+  }
 }

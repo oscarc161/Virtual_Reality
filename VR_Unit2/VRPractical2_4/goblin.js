@@ -3,7 +3,7 @@ class Goblin{
     this.x = x;
     this.dx = 0.1;
     this.y = y;
-    this.dy = 0.01;
+    this.dy = 0.05;
     this.z = z;
     this.op = 1;
     this.dr = 1;
